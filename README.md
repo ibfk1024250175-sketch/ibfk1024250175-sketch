@@ -1,16 +1,20 @@
-## Hi there 👋
+🐈 Mi Perfil Personal
 
-<!--
-**ibfk1024250175-sketch/ibfk1024250175-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎸 Melómano: STAKE
+Fan del post-metal y sludge belga. Disfruto de las atmósferas densas y los riffs potentes.
+*   **Escuchando ahora:** El álbum *Critical Method*.
+*   **Referencia:** Explora su discografía completa en su [Perfil de Spotify](open.spotify.com).
 
-Here are some ideas to get you started:
+## 🎮 Gamer de Aventura
+Me encantan los títulos que priorizan la exploración, la narrativa y los mundos inmersivos.
+*   **Géneros favoritos:** Acción-Aventura, Metroidvania y RPG de mundo abierto.
+*   **Próximos lanzamientos:** Consulto las fechas en el [Calendario de lanzamientos de 3DJuegos](www.3djuegos.com).
+*   **Top valorados:** Reviso los mejores puntuados en [Metacritic Adventure Games](www.metacritic.com).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎬 Cine y Felinos
+Si sale un gato o es una historia de aventura épica, probablemente ya la vi o está en mi lista.
+*   **Película destacada:** *Flow* (Ganadora del Oscar 2025).
+*   **Género preferido:** Animación y Fantasía.
+*   **Búsqueda de recomendaciones:** Uso el [Buscador de películas de FilmAffinity](www.filmaffinity.com) para encontrar nuevas joyas.
+
+---
